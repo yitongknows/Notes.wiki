@@ -1,6 +1,4 @@
 Welcome to the Notes wiki!
-
-|C#| |
-|:--:|:--:|
-| ![notes](Notes)| |
-| ![String](C#_String)| |
+## C#
+* [[Git Essentials|Git Essentials]]
+* [[String|C#_String]]
