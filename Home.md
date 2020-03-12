@@ -1,5 +1,6 @@
 Welcome to the Notes wiki!
 
-|Notes| |
+|C#| |
 |:--:|:--:|
-| ![notes](C:\Users\YITONG\Downloads\notes.png)| |
+| ![notes](Notes)| |
+| ![String](C#_String)| |
