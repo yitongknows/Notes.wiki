@@ -5,6 +5,6 @@ Welcome to the Notes wiki!
 ## C#
 * [[String|C#_String]]
 
-# Python Pandas
+## Python Pandas
 * [[Series|Series]]
 * [[Data Frame|Data Frame]]
